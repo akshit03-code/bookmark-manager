@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Save Bookmarks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+
+<div class="container">
+  <div class="header">
+    <h1>My <span>BookMarks</span></h1>
+    <p>Save your stuff and access anytime</p>
+  </div>
+
+  <div class="navbar">
+    <div class="heading-2">
+      <button id="plus-btn">+</button>
+      <h2> Add New Bookmark </h2>
+    </div>
+    <!-- Getting Input -->
+    <div class="inputs">
+      <!--   <h1>Enter your stuff!</h1> -->
+      <div class="input-box">
+        <h3>Website Name</h3>
+        <input type="text" id="website-name" placeholder="Enter Website Name">
+      </div>
+      <div class="input-box">
+        <h3>Website URL</h3>
+        <input type="url" id="website-url" placeholder="e.g. https://www.google.com">
+      </div>
+
+      <button id="add-bookmark">
+        Add BookMark
+      </button>
+    </div>
+  </div>
+
+  <!-- Search -->
+
+  <form class="search-bar">
+      <input type="text" placeholder="Search bookmarks...">
+    </form>
+    <hr>
+
+  <!-- Cards -->
+
+  <div class="bookmarks">
+  </div>
+
+<script src="bookmarks.js"></script>
+  </body>
+  </html>
+  
